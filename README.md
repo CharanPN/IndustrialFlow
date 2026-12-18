@@ -6,7 +6,9 @@ IndustrialFlow is a batch ETL pipeline and read-only analytics dashboard for ind
 
 ## Live dashboard
 
-Publication pending. This section will link to the verified Streamlit deployment.
+[![Open IndustrialFlow on Streamlit](https://img.shields.io/badge/Streamlit-Live_dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://industrialflow.streamlit.app/)
+
+[Open the live dashboard](https://industrialflow.streamlit.app/) to explore stored measurements, data quality and ETL run history.
 
 ![IndustrialFlow overview showing stored measurements and pipeline activity](docs/dashboard-overview.png)
 
