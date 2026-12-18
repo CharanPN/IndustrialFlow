@@ -1,0 +1,211 @@
+[
+  {
+    "reading_id": 1,
+    "machine_id": "SIM-1",
+    "timestamp": "2024-01-01T00:00:00Z",
+    "air_temperature_c": 24,
+    "process_temperature_c": 85,
+    "rotational_speed_rpm": 1450,
+    "torque_nm": 40,
+    "tool_wear_min": 0
+  },
+  {
+    "reading_id": 2,
+    "machine_id": "SIM-2",
+    "timestamp": "2024-01-01T01:00:00+05:30",
+    "air_temperature_c": 25,
+    "process_temperature_c": 38,
+    "rotational_speed_rpm": 1451,
+    "torque_nm": 41,
+    "tool_wear_min": 3
+  },
+  {
+    "reading_id": 3,
+    "machine_id": "SIM-3",
+    "timestamp": "2024-01-01T02:00:00Z",
+    "air_temperature_c": 26,
+    "process_temperature_c": 39,
+    "rotational_speed_rpm": -1,
+    "torque_nm": 42,
+    "tool_wear_min": 6
+  },
+  {
+    "reading_id": 4,
+    "machine_id": "SIM-1",
+    "timestamp": "2024-01-01T03:00:00+05:30",
+    "air_temperature_c": 27,
+    "process_temperature_c": 40,
+    "rotational_speed_rpm": 1453,
+    "torque_nm": 43,
+    "tool_wear_min": 9
+  },
+  {
+    "reading_id": 5,
+    "machine_id": "SIM-2",
+    "timestamp": "2024-01-01T04:00:00Z",
+    "air_temperature_c": 24,
+    "process_temperature_c": 500,
+    "rotational_speed_rpm": 1454,
+    "torque_nm": 44,
+    "tool_wear_min": 12
+  },
+  {
+    "reading_id": 6,
+    "machine_id": "SIM-3",
+    "timestamp": "2024-01-01T05:00:00+05:30",
+    "air_temperature_c": 25,
+    "process_temperature_c": 37,
+    "rotational_speed_rpm": 1455,
+    "torque_nm": 40,
+    "tool_wear_min": 15
+  },
+  {
+    "reading_id": 7,
+    "machine_id": "SIM-1",
+    "timestamp": "2024-01-01T06:00:00Z",
+    "air_temperature_c": 26,
+    "process_temperature_c": 38,
+    "rotational_speed_rpm": 1456,
+    "torque_nm": -4,
+    "tool_wear_min": 18
+  },
+  {
+    "reading_id": 8,
+    "machine_id": "SIM-2",
+    "timestamp": "2024-01-01T07:00:00+05:30",
+    "air_temperature_c": 27,
+    "process_temperature_c": 39,
+    "rotational_speed_rpm": 1457,
+    "torque_nm": 42,
+    "tool_wear_min": 21
+  },
+  {
+    "reading_id": 9,
+    "machine_id": "SIM-3",
+    "timestamp": "2024-01-01T08:00:00Z",
+    "air_temperature_c": 24,
+    "process_temperature_c": 40,
+    "rotational_speed_rpm": 1458,
+    "torque_nm": 43,
+    "tool_wear_min": -1
+  },
+  {
+    "reading_id": 10,
+    "machine_id": "SIM-1",
+    "timestamp": "2024-01-01T09:00:00+05:30",
+    "air_temperature_c": 25,
+    "process_temperature_c": 41,
+    "rotational_speed_rpm": 1459,
+    "torque_nm": 44,
+    "tool_wear_min": 27
+  },
+  {
+    "reading_id": 11,
+    "machine_id": "SIM-2",
+    "timestamp": "bad-date",
+    "air_temperature_c": 26,
+    "process_temperature_c": 37,
+    "rotational_speed_rpm": 1460,
+    "torque_nm": 40,
+    "tool_wear_min": 30
+  },
+  {
+    "reading_id": 12,
+    "machine_id": "SIM-3",
+    "timestamp": "2024-01-01T11:00:00+05:30",
+    "air_temperature_c": 27,
+    "process_temperature_c": 38,
+    "rotational_speed_rpm": 1461,
+    "torque_nm": 41,
+    "tool_wear_min": 33
+  },
+  {
+    "reading_id": 13,
+    "timestamp": "2024-01-01T12:00:00Z",
+    "air_temperature_c": 24,
+    "process_temperature_c": 39,
+    "rotational_speed_rpm": 1462,
+    "torque_nm": 42,
+    "tool_wear_min": 36
+  },
+  {
+    "reading_id": 14,
+    "machine_id": "SIM-2",
+    "timestamp": "2024-01-01T13:00:00+05:30",
+    "air_temperature_c": 25,
+    "process_temperature_c": 40,
+    "rotational_speed_rpm": 1463,
+    "torque_nm": 43,
+    "tool_wear_min": 39
+  },
+  {
+    "reading_id": 15,
+    "machine_id": "SIM-3",
+    "timestamp": "2024-01-01T14:00:00Z",
+    "air_temperature_c": 26,
+    "process_temperature_c": 41,
+    "rotational_speed_rpm": 1464,
+    "torque_nm": "broken",
+    "tool_wear_min": 42
+  },
+  {
+    "reading_id": 16,
+    "machine_id": "SIM-1",
+    "timestamp": "2024-01-01T15:00:00+05:30",
+    "air_temperature_c": 27,
+    "process_temperature_c": 37,
+    "rotational_speed_rpm": 1465,
+    "torque_nm": 40,
+    "tool_wear_min": 45
+  },
+  {
+    "reading_id": 16,
+    "machine_id": "SIM-1",
+    "timestamp": "2024-01-01T15:00:00+05:30",
+    "air_temperature_c": 27,
+    "process_temperature_c": 37,
+    "rotational_speed_rpm": 1465,
+    "torque_nm": 60,
+    "tool_wear_min": 45
+  },
+  {
+    "reading_id": 17,
+    "machine_id": "SIM-2",
+    "timestamp": "2024-01-01T16:00:00Z",
+    "air_temperature_c": 24,
+    "process_temperature_c": 38,
+    "rotational_speed_rpm": 1466,
+    "torque_nm": 41,
+    "tool_wear_min": 48
+  },
+  {
+    "reading_id": 18,
+    "machine_id": "SIM-3",
+    "timestamp": "2024-01-01T17:00:00+05:30",
+    "air_temperature_c": 25,
+    "process_temperature_c": 39,
+    "rotational_speed_rpm": 1467,
+    "torque_nm": 42,
+    "tool_wear_min": 51
+  },
+  {
+    "reading_id": 19,
+    "machine_id": "SIM-1",
+    "timestamp": "2024-01-01T18:00:00Z",
+    "air_temperature_c": 26,
+    "process_temperature_c": 40,
+    "rotational_speed_rpm": 1468,
+    "torque_nm": 43,
+    "tool_wear_min": 54
+  },
+  {
+    "reading_id": 20,
+    "machine_id": "SIM-2",
+    "timestamp": "2024-01-01T19:00:00+05:30",
+    "air_temperature_c": 27,
+    "process_temperature_c": 41,
+    "rotational_speed_rpm": 1469,
+    "torque_nm": 44,
+    "tool_wear_min": 57
+  }
+]
